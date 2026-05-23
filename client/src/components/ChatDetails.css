@@ -1,0 +1,73 @@
+.chat-details {
+  height: 100%;
+  padding: 1.25rem;
+  font-size: 14px;
+}
+
+.chat-details-empty {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chat-details-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  margin-bottom: 0.75rem;
+}
+
+.chat-details-hint {
+  color: var(--color-muted);
+  line-height: 1.55;
+  font-size: 13px;
+}
+
+.chat-details-profile {
+  text-align: center;
+  padding-top: 0.5rem;
+}
+
+.chat-details-avatar {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-details-profile h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: var(--color-text);
+}
+
+.chat-details-username {
+  font-size: 13px;
+  color: var(--color-muted);
+  margin-bottom: 1rem;
+}
+
+.chat-details-status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0.3rem 0.75rem;
+  border-radius: 99px;
+  background: var(--color-surface-2);
+  color: var(--color-muted);
+}
+
+.chat-details-status.online {
+  background: #dcfce7;
+  color: var(--color-success);
+}
